@@ -1,19 +1,24 @@
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=30&duration=2500&pause=999999&color=C6A4FF&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Karen+Vanessa+Paternina+Yepes" alt="Karen Vanessa Paternina Yepes"/>
+
 <a href="https://github.com/TU_USUARIO">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&duration=2800&pause=1200&color=9655FF&center=true&vCenter=true&width=700&height=50&lines=%3E+Initializing+ProyectoNessa...;%3E+Karen+Vanessa+Paternina+Yepes_;%3E+Systems+Engineering+Student_;%3E+Software+Quality+%7C+QA+Tester_;%3E+Cybersecurity+%26+Data+Analysis+Specialist_;%3E+Build.+Test.+Innovate._" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&duration=2800&pause=1200&color=9655FF&center=true&vCenter=true&width=650&height=45&lines=%3E+Initializing+ProyectoNessa...;%3E+Systems+Engineering+Student;%3E+Software+Quality+%7C+QA+Tester;%3E+Cybersecurity+%26+Data+Analysis+Specialist;%3E+Build.+Test.+Innovate." alt="Typing SVG"/>
 </a>
 
-<br/>
+<br/><br/>
 
-<a href="https://www.linkedin.com/in/TU_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0F?style=for-the-badge&logo=linkedin&logoColor=9655FF" alt="LinkedIn"/></a>
-<a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/Gmail-0A0A0F?style=for-the-badge&logo=gmail&logoColor=C6A4FF" alt="Gmail"/></a>
-<a href="https://github.com/TU_USUARIO"><img src="https://img.shields.io/badge/GitHub-0A0A0F?style=for-the-badge&logo=github&logoColor=9655FF" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/TU_LINKEDIN/"><img src="linkedin.svg" height="40" alt="LinkedIn"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="mailto:TU_CORREO@gmail.com"><img src="email.svg" height="40" alt="Email"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/TU_USUARIO?tab=repositories"><img src="terminal.svg" height="40" alt="Repositories"/></a>
 
-<br/>
+<br/><br/>
 
-<img src="https://img.shields.io/github/followers/TU_USUARIO?label=FOLLOWERS&style=for-the-badge&color=6B2FD9&labelColor=0A0A0F" alt="Followers"/>
-<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=PROFILE%20VIEWS&color=9655FF&style=for-the-badge" alt="Profile views"/>
+<a href="https://github.com/TU_USUARIO?tab=followers"><img src="https://custom-icon-badges.demolab.com/github/followers/TU_USUARIO?logo=person-add&label=FOLLOW&color=9655FF&labelColor=6B2FD9&style=for-the-badge" alt="Followers"/></a>
+<a href="https://github.com/TU_USUARIO?tab=repositories"><img src="https://custom-icon-badges.demolab.com/github/stars/TU_USUARIO?logo=star&label=STARS&color=C6A4FF&labelColor=7B4FC9&style=for-the-badge" alt="Stars"/></a>
+<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=VISITORS&color=4A3A6B&style=for-the-badge" alt="Visitors"/>
 
 </div>
 
