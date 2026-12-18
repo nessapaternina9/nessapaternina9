@@ -1,21 +1,19 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=30&duration=2500&pause=99999&color=9655FF&center=true&vCenter=true&repeat=false&width=750&height=55&letterSpacing=4px&lines=KAREN+VANESSA+PATERNINA+YEPES" alt="Karen Vanessa Paternina Yepes"/>
-
 <a href="https://github.com/TU_USUARIO">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=2800&pause=1200&color=39FF14&center=true&vCenter=true&width=650&height=40&lines=%3E+Systems+Engineering+Student;%3E+Software+Quality+%7C+QA+Tester;%3E+Cybersecurity+%26+Data+Analysis+Specialist;%3E+Build.+Test.+Innovate." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&duration=2800&pause=1200&color=9655FF&center=true&vCenter=true&width=700&height=50&lines=%3E+Initializing+ProyectoNessa...;%3E+Karen+Vanessa+Paternina+Yepes_;%3E+Systems+Engineering+Student_;%3E+Software+Quality+%7C+QA+Tester_;%3E+Cybersecurity+%26+Data+Analysis+Specialist_;%3E+Build.+Test.+Innovate._" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/TU_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0F?style=for-the-badge&logo=linkedin&logoColor=39FF14" alt="LinkedIn"/></a>
-<a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/Gmail-0A0A0F?style=for-the-badge&logo=gmail&logoColor=9655FF" alt="Gmail"/></a>
-<a href="https://github.com/TU_USUARIO"><img src="https://img.shields.io/badge/GitHub-0A0A0F?style=for-the-badge&logo=github&logoColor=FF6A00" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/TU_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0F?style=for-the-badge&logo=linkedin&logoColor=9655FF" alt="LinkedIn"/></a>
+<a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/Gmail-0A0A0F?style=for-the-badge&logo=gmail&logoColor=C6A4FF" alt="Gmail"/></a>
+<a href="https://github.com/TU_USUARIO"><img src="https://img.shields.io/badge/GitHub-0A0A0F?style=for-the-badge&logo=github&logoColor=9655FF" alt="GitHub"/></a>
 
 <br/>
 
 <img src="https://img.shields.io/github/followers/TU_USUARIO?label=FOLLOWERS&style=for-the-badge&color=6B2FD9&labelColor=0A0A0F" alt="Followers"/>
-<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=PROFILE%20VIEWS&color=FF6A00&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=PROFILE%20VIEWS&color=9655FF&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
