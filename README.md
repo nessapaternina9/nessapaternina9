@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=30&duration=2500&pause=999999&color=C6A4FF&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Karen+Vanessa+Paternina+Yepes" alt="Karen Vanessa Paternina Yepes"/>
-
-<a href="https://github.com/TU_USUARIO">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=24&duration=2800&pause=1200&color=9655FF&center=true&vCenter=true&width=650&height=45&lines=%3E+Initializing+ProyectoNessa...;%3E+Systems+Engineering+Student;%3E+Software+Quality+%7C+QA+Tester;%3E+Cybersecurity+%26+Data+Analysis+Specialist;%3E+Build.+Test.+Innovate." alt="Typing SVG"/>
-</a>
+<img src="name_glitch.svg" width="100%" alt="Karen Vanessa Paternina Yepes"/>
 
 <br/><br/>
 
@@ -12,13 +8,13 @@
 &nbsp;&nbsp;&nbsp;
 <a href="mailto:TU_CORREO@gmail.com"><img src="email.svg" height="40" alt="Email"/></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/TU_USUARIO?tab=repositories"><img src="terminal.svg" height="40" alt="Repositories"/></a>
+<a href="https://github.com/nessapaternina9?tab=repositories"><img src="terminal.svg" height="40" alt="Repositories"/></a>
 
 <br/><br/>
 
-<a href="https://github.com/TU_USUARIO?tab=followers"><img src="https://custom-icon-badges.demolab.com/github/followers/TU_USUARIO?logo=person-add&label=FOLLOW&color=9655FF&labelColor=6B2FD9&style=for-the-badge" alt="Followers"/></a>
-<a href="https://github.com/TU_USUARIO?tab=repositories"><img src="https://custom-icon-badges.demolab.com/github/stars/TU_USUARIO?logo=star&label=STARS&color=C6A4FF&labelColor=7B4FC9&style=for-the-badge" alt="Stars"/></a>
-<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=VISITORS&color=4A3A6B&style=for-the-badge" alt="Visitors"/>
+<a href="https://github.com/nessapaternina9?tab=followers"><img src="https://custom-icon-badges.demolab.com/github/followers/nessapaternina9?logo=person-add&label=FOLLOW&color=9655FF&labelColor=6B2FD9&style=for-the-badge" alt="Followers"/></a>
+<a href="https://github.com/nessapaternina9?tab=repositories"><img src="https://custom-icon-badges.demolab.com/github/stars/nessapaternina9?logo=star&label=STARS&color=C6A4FF&labelColor=7B4FC9&style=for-the-badge" alt="Stars"/></a>
+<img src="https://komarev.com/ghpvc/?username=nessapaternina9&label=VISITORS&color=4A3A6B&style=for-the-badge" alt="Visitors"/>
 
 </div>
 
