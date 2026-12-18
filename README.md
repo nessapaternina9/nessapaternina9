@@ -1,3 +1,22 @@
+<div align="center">
+
+<a href="https://github.com/TU_USUARIO">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=9655FF&center=true&vCenter=true&width=620&height=50&lines=Karen+Vanessa+Paternina+Yepes;Systems+Engineering+Student;Software+Quality+%7C+QA+Tester;Build.+Test.+Innovate." alt="Typing SVG" />
+</a>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/TU_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-9655FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/Gmail-9655FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<a href="https://github.com/TU_USUARIO"><img src="https://img.shields.io/badge/GitHub-9655FF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+<br/>
+
+<img src="https://img.shields.io/github/followers/TU_USUARIO?label=Followers&style=for-the-badge&color=C6A4FF&labelColor=1F1A2E" alt="Followers"/>
+<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=Profile%20views&color=C6A4FF&style=for-the-badge" alt="Profile views"/>
+
+</div>
+
 # KAREN VANESSA PATERNINA YEPES
 
 ### SYSTEMS ENGINEERING · SOFTWARE QUALITY · TECHNOLOGY & INNOVATION
